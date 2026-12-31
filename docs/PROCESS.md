@@ -141,8 +141,9 @@ changes to them merge cleanly:
 
 ## Repository setup
 
-- **Issues and Actions:** GitHub turns both off in a fork. Turn on Issues in Settings, and enable
-  workflows on the Actions tab, then disable the ones listed above.
+- **Issues:** GitHub turns them off in a fork, so turn them on in Settings.
+- **Actions:** on, so disable the workflows listed above on the Actions tab. A push to `latest`
+  starts the image publishing one.
 - **Merging:** allow squash merging, with the PR title as the default message, and merge commits,
   for Floppy's changes.
 - **Required status checks:** `lint`, `test (3.12)`, and `migration-order`, beyond
