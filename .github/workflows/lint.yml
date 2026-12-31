@@ -47,6 +47,9 @@ jobs:
         with:
           node-version: "22"
 
+      - name: Dev process check
+        run: node scripts/dev-process/check-process.mjs
+
       # Technical results only. Design review is separate
       # (design-acceptance.yml), so a pending maintainer approval never
       # reads as a lint failure.
