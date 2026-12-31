@@ -1,0 +1,37 @@
+[
+  {
+    "name": "area: ui",
+    "color": "bfd4f2",
+    "description": "Shared React components, Django templates, themes, and navigation"
+  },
+  {
+    "name": "area: tracking",
+    "color": "bfd4f2",
+    "description": "Media, metadata providers, plays, history, statistics, and the calendar"
+  },
+  {
+    "name": "area: lists",
+    "color": "bfd4f2",
+    "description": "Lists, smart lists, and their filters"
+  },
+  {
+    "name": "area: integrations",
+    "color": "bfd4f2",
+    "description": "Imports, two-way sync, webhooks, and media servers"
+  },
+  {
+    "name": "area: api",
+    "color": "bfd4f2",
+    "description": "The REST API, its OpenAPI contract, and the MCP server"
+  },
+  {
+    "name": "area: native",
+    "color": "bfd4f2",
+    "description": "The Expo app on iOS and Android"
+  },
+  {
+    "name": "area: platform",
+    "color": "bfd4f2",
+    "description": "Accounts, database, background jobs, Docker, deployment, and CI"
+  }
+]
