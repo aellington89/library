@@ -42,5 +42,5 @@ read these facts:
 | Next version      | `node scripts/dev-process/release.mjs next` |
 | Prepare a release | `node scripts/dev-process/release.mjs prepare`; no file holds the version, which the image build takes from the tag. Publishing isn't set up yet (docs/PROCESS.md, "Release") |
 | User guide        | n/a: Library has no guide of its own yet. README.md and docs/install.md cover installing it, and Floppy's wiki (https://github.com/dannyvfilms/Floppy/wiki) covers using it |
-| Roadmap           | This repository's GitHub milestones, named `Phase <n>: <name>`; there are none yet, and `/design phase` proposes the first |
+| Roadmap           | This repository's GitHub milestones, named `Phase <n>: <name>`. docs/design/roadmap.md gives their order, and what stays in the backlog |
 | GitHub project    | https://github.com/users/aellington89/projects/35 |
